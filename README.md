@@ -36,3 +36,4 @@ uv run python main.py
 | lycées | 115 | 112.1 | 69.6 | 153.3 |
 
 
+Le résultat montre que l'IPS est sensiblement identique quelque soit le niveau des établissements.
