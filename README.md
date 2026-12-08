@@ -1,11 +1,11 @@
 
 # Projet IPS:	
-```
+
 le main renvoie un tableau :pour chaque type d'établissements (collèges, lycées), affiche le nombre d'établissements, l'IPS moyen
 l'IPS minimum, l'IPS maximum
-```
+
 ## Les données:
-```
+
 la source des données : DEPP, data.education.gouv.fr,
 la licence :Licence Ouverte 2.0
 
@@ -13,28 +13,26 @@ fichier à copier dans le dossier 'data' :
 -----------------------------------------
 ips-colleges-rhone.csv : IPS des 173 collèges du Rhône, rentrée 2024-2025
 ips-lycees-rhone.csv : IPS des 115 lycées du Rhône, rentrée 2024-2025
-```
+
 
 ## Installer: 
 
-```
-Dans le terminal de VS Code, installer l'environnement virtuel et pandas 
 
+Dans le terminal de VS Code, installer l'environnement virtuel et pandas 
+```
 uv venv
 uv pip install -r requirements.txt
 ```
 
 ## puis lancer le script dans le terminal de VS Code	
 
-```
 uv run python main.py
-```
+
 ## Résultat :
 
-```
-Niveaux : 2
-     niveau  etablissements  ips_moyen  ips_min  ips_max
- 0  collèges             173      110.8     69.1    154.1
- 1    lycees             115      112.1     69.6    153.3
-```
+| niveau | etablissements | ips_moyen | ips_min | ips_max |
+| :--- | :---: | :---: | :---: | :---: |
+| collèges | 173 | 110.8 | 69.1 | 154.1 |
+| lycées | 115 | 112.1 | 69.6 | 153.3 |
+
 
