@@ -2,7 +2,7 @@
 # Projet IPS:	
 
 le main renvoie un tableau :pour chaque type d'établissements (collèges, lycées), affiche le nombre d'établissements, l'IPS moyen
-l'IPS minimum, l'IPS maximum
+l'IPS minimum, l'IPS median, l'IPS maximum
 
 ## Les données:
 
@@ -30,10 +30,9 @@ uv run python main.py
 
 ## Résultat :
 
-| niveau | etablissements | ips_moyen | ips_min | ips_max |
-| :--- | :---: | :---: | :---: | :---: |
-| collèges | 173 | 110.8 | 69.1 | 154.1 |
-| lycées | 115 | 112.1 | 69.6 | 153.3 |
-
+| Niveau    | Établissements | IPS moyen | IPS médian | IPS min | IPS max |
+|------------|---------------:|-----------:|------------:|---------:|---------:|
+| Collèges   | 173 | 110.8 | 110.5 | 69.1 | 154.1 |
+| Lycées     | 115 | 112.1 | 114.7 | 69.6 | 153.3 |
 
 Le résultat montre que l'IPS est sensiblement identique quelque soit le niveau des établissements.
