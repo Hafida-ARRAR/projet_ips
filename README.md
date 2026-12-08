@@ -7,15 +7,20 @@ l'IPS minimum, l'IPS median, l'IPS maximum
 ## Les données:
 
 la source des données : 
-> DEPP, data.education.gouv.fr,
+
+> DEPP, data.education.gouv.fr
+
 la licence :
+
 > Licence Ouverte 2.0
+
 
 fichier à copier dans le dossier 'data' :
 -----------------------------------------
-ips-colleges-rhone.csv : IPS des 173 collèges du Rhône, rentrée 2024-2025
-ips-lycees-rhone.csv : IPS des 115 lycées du Rhône, rentrée 2024-2025
 
+> ips-colleges-rhone.csv : IPS des 173 collèges du Rhône, rentrée 2024-2025
+
+> ips-lycees-rhone.csv : IPS des 115 lycées du Rhône, rentrée 2024-2025
 
 ## Installer: 
 
