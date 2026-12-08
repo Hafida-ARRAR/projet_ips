@@ -15,9 +15,11 @@ ips-colleges-rhone.csv : IPS des 173 collèges du Rhône, rentrée 2024-2025
 ips-lycees-rhone.csv : IPS des 115 lycées du Rhône, rentrée 2024-2025
 ```
 
-## Installer: Dans le terminal de VS Code, installer l'environnement virtuel et pandas 
+## Installer: 
 
 ```
+Dans le terminal de VS Code, installer l'environnement virtuel et pandas 
+
 uv venv
 uv pip install -r requirements.txt
 ```
