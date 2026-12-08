@@ -6,8 +6,10 @@ l'IPS minimum, l'IPS median, l'IPS maximum
 
 ## Les données:
 
-la source des données : DEPP, data.education.gouv.fr,
-la licence :Licence Ouverte 2.0
+la source des données : 
+> DEPP, data.education.gouv.fr,
+la licence :
+> Licence Ouverte 2.0
 
 fichier à copier dans le dossier 'data' :
 -----------------------------------------
@@ -25,9 +27,9 @@ uv pip install -r requirements.txt
 ```
 
 ## puis lancer le script dans le terminal de VS Code	
-
+```
 uv run python main.py
-
+```
 ## Résultat :
 
 | Niveau    | Établissements | IPS moyen | IPS médian | IPS min | IPS max |
