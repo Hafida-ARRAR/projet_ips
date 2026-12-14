@@ -8,6 +8,8 @@ l'IPS minimum, l'IPS median, l'IPS maximum
 
 la source des données : 
 
+*copier les sources dans le dossier "data"*
+
 > DEPP, data.education.gouv.fr
 
 la licence :
@@ -26,13 +28,15 @@ fichier à copier dans le dossier 'data' :
 
 
 Dans le terminal de VS Code, installer l'environnement virtuel et pandas 
-```
+
+```powershell
 uv venv
 uv pip install -r requirements.txt
 ```
 
-## puis lancer le script dans le terminal de VS Code	
-```
+## lancer le script dans le terminal de VS Code	
+
+```powershell
 uv run python main.py
 ```
 ## Résultat :
